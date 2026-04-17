@@ -1,0 +1,15 @@
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\bin\Debug\PhoneBook.exe.config
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\bin\Debug\PhoneBook.exe
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\bin\Debug\PhoneBook.pdb
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.AddForm.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.MainForm.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.Properties.Resources.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.SearchAddressForm.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.SearchNameForm.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.SearchPhoneForm.resources
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.csproj.GenerateResource.cache
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.exe
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.pdb
+C:\Users\admin\source\repos\Lab1_PE\PhoneBook\obj\Debug\PhoneBook.exe.config
